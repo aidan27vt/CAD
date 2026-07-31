@@ -1,0 +1,29 @@
+# ---- SOLIDWORKS lock and temp files ----
+~$*
+*.~*
+*.swp
+*.sldlfp.bak
+
+# ---- Backup copies ----
+*.bak
+*.SLDPRT.bak
+*.SLDASM.bak
+*.SLDDRW.bak
+Backup/
+backup/
+
+# ---- Rebuilt/derived data ----
+*.SLDPRT.orig
+*.SLDASM.orig
+*.CATPart
+*.CATProduct
+
+# ---- eDrawings and viewer exports (regenerate as needed) ----
+*.easm
+*.eprt
+*.edrw
+
+# ---- OS clutter ----
+.DS_Store
+Thumbs.db
+desktop.ini
